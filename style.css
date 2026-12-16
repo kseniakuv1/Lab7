@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #080A20;
+    color: #DCE3FF;
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+    min-height: 180px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 7%;
+    background-color: #0F115C;
+}
+
+.title {
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.title p {
+    color: #48C6EF;
+    margin-top: 5px;
+}
+
+.logo {
+    object-fit: contain;
+    height: 100px;
+}
+.center h1 {
+     font-size: 27px;
+    text-align: center;
+}
+.search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search input {
+    width: 250px;
+    padding: 10px;
+    border: 1px solid #080a20;
+    background: #DCE3FF;
+    outline: none;
+    border-radius: 10px;
+}
+
+button {
+    padding: 11px 22px;
+    background-color: #7888d4;
+    color: #DCE3FF;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+button:hover {
+    background-color: #292D9B;
+}
+
+.contact {
+    background-color: #746BFF;
+    color: #DCE3FF;
+}
+
+
+nav {
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    border-bottom: 2px solid #DCE3FF;
+}
+
+nav a {
+    text-decoration: none;
+    color: #DCE3FF;
+}
+
+nav a:hover {
+    color: #746BFF;
+}
+
+main {
+    padding: 40px 10%;
+}
+
+.article {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 35px;
+}
+
+.article img {
+    width: 55%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.description {
+    flex: 1;
+}
+
+.description h2 {
+    margin-bottom: 20px;
+    font-size: 23px;
+}
+
+.description p {
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+
+.banner {
+    height: 100px;
+    background-color: #0F115C;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.banner h2 {
+    font-size: 22px;
+    font-weight: normal;
+}
+
+/* Подвал */
+
+footer {
+    height: 65px;
+    background-color:#080A20;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+}
+
+/* Адаптация */
+
+@media (max-width: 700px) {
+    header {
+        height: auto;
+        padding: 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        height: auto;
+        padding: 15px;
+    }
+
+    main {
+        padding: 25px;
+    }
+
+    .article {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .article img {
+        width: 100%;
+    }
+}
